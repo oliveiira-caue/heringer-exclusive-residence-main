@@ -1,0 +1,12 @@
+export { Header } from "./Header";
+export { Hero } from "./Hero";
+export { Benefits } from "./Benefits";
+export { About } from "./About";
+export { Gallery } from "./Gallery";
+export { Differentials } from "./Differentials";
+export { QualityStandards } from "./QualityStandards";
+export { Location } from "./Location";
+export { Lifestyle } from "./Lifestyle";
+export { CTAFinal } from "./CTAFinal";
+export { Footer } from "./Footer";
+export { WhatsAppButton } from "./WhatsAppButton";
